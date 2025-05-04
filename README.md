@@ -6,6 +6,13 @@ notes for share online
 Markdown 教程 
 https://markdown.com.cn/basic-syntax/
 
+Markdown 解析器变更 https://gitee.com/help/articles/4130#article-header0
+
+支持Jupyter Notebook https://gitee.com/help/articles/4273  
+Gitee 近期增加了对 Jupyter Notebook 文档 (.ipynb) 的渲染支持，渲染效果如下所示
+
+Gitee Pages https://gitee.com/help/articles/4136
+
 #### 特技
 1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
 2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
