@@ -13,6 +13,12 @@ Gitee 近期增加了对 Jupyter Notebook 文档 (.ipynb) 的渲染支持，渲�
 
 Gitee Pages https://gitee.com/help/articles/4136
 
+### 常用链接
+DiskGenius 下载：https://www.diskgenius.cn/download.php  
+傲梅分区助手下载链接：https://www.disktool.cn/download.html  
+7-Zip download https://www.7-zip.org/download.html  
+7-Zip Zstandard Edition https://github.com/mcmilk/7-Zip-zstd  
+
 #### 特技
 1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
 2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
