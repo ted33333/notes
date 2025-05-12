@@ -17,5 +17,10 @@ C盘太小被占满，D盘空间也所剩无几，建议购买一个新的SSD，
 
 拆机视频： https://www.bilibili.com/video/BV1P4411274j/?vd_source=004d9ee5f96f6718075521be31f53809
 
+DiskGenius 下载：https://www.diskgenius.cn/download.php
+傲梅分区助手下载链接：https://www.disktool.cn/download.html
 
-
+1. 关机，拆开后盖，装上SSD，在装好后盖
+2. 开机，复制所有D盘文件到新的磁盘，假设为E盘
+3. 清空D盘，用“傲梅分区助手”，合并D盘到C盘
+4. 重启电脑
