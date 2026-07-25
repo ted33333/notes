@@ -14,6 +14,7 @@ Gitee 近期增加了对 Jupyter Notebook 文档 (.ipynb) 的渲染支持，渲�
 Gitee Pages https://gitee.com/help/articles/4136
 
 ### 常用链接
+Rufus下载：https://rufus.ie/downloads/
 DiskGenius 下载：https://www.diskgenius.cn/download.php  
 傲梅分区助手下载链接：https://www.disktool.cn/download.html  
 7-Zip download https://www.7-zip.org/download.html  
